@@ -48,3 +48,10 @@
 - **Evidence:** IRC daemon listening on TCP port 6667 (`UnrealIRCd`)
 - **Remediation:** Replace the installation with a verified checksum-validated UnrealIRCd release (3.2.8.1-patched or newer).
 - **Source:** https://nvd.nist.gov/vuln/detail/CVE-2010-2075
+
+- ## SMB disk share reports guest read/write permissions
+
+- **Evidence:** In `Final-6.ipynb`, `In [26]`, the SMB enumeration reported anonymous `READ/WRITE` access to the `tmp` disk share.
+- **Risk:** If guest write access is unintended and effective, unauthenticated users could modify files in the share. The enumeration reported permissions; no file write or sensitive-file exposure was demonstrated.
+- **Recommended fix:** If guest access is not intended, disable it for the share. Limit write access to authorized users and review both the Samba share settings and the underlying filesystem permissions.
+- **Source:** [Samba `smb.conf` manual](https://www.samba.org/samba/docs/current/man-html/smb.conf.5)[1] (`guest ok`, `read only`, and `write list`).
