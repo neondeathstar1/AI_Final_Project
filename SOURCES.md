@@ -7,7 +7,7 @@
 - **CVE-2011-3192 (Apache HTTP Server Range Header DoS):** https://nvd.nist.gov/vuln/detail/CVE-2011-3192
 - **CVE-2007-2447 (Samba 3.0.20 Username Map Script):** https://nvd.nist.gov/vuln/detail/CVE-2007-2447
 - **CVE-2010-2075 (UnrealIRCd 3.2.8.1 Backdoor):** https://nvd.nist.gov/vuln/detail/CVE-2010-2075
-- - **SMB guest share permissions:** [Samba `smb.conf` manual](https://www.samba.org/samba/docs/current/man-html/smb.conf.5) (`guest ok`, `read only`, and `write list`).
+- **SMB guest share permissions:** [Samba `smb.conf` manual](https://www.samba.org/samba/docs/current/man-html/smb.conf.5) (`guest ok`, `read only`, and `write list`).
 
 ## Partner B: Juice Shop web findings
 
