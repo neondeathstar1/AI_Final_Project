@@ -1,4 +1,3 @@
-# AI_Final_Project
 # AI Security Analyst for an Isolated Lab
 
 IT7075 · Applied AI for Cybersecurity
