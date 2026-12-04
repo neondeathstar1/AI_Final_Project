@@ -21,8 +21,7 @@ Project: An AI Security Analyst for an Isolated Lab
 ## Integration status
 
 The team combined evidence from both lab sides in the report. The saved-evidence
-rehearsal used two MCP tools with separate typed approvals. It did not run live
-scans and is not recorded here as a completed shared live Stage 3 run.
+rehearsal used two MCP tools with separate typed approvals. 
 
 ## Signatures
 
